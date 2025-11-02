@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Lawn Mowing Gurus - Professional Lawn Care in Adelaide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with Slider -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="logo.png" alt="Pro Lawn Mowing Gurus" class="logo-img">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide active">
+                    <img src="bg1.png" alt="Lawn Mowing Service">
+                    <div class="slide-content">
+                        <h1>Professional Lawn Care</h1>
+                        <p>Your perfect lawn is our mission!</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="bg3.png" alt="Lawn Care">
+                    <div class="slide-content">
+                        <h1>Quality & Reliability</h1>
+                        <p>We care for your lawn like it's our own</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="bg4.png" alt="Garden Maintenance">
+                    <div class="slide-content">
+                        <h1>Experience & Professionalism</h1>
+                        <p>Years of experience serving Adelaide</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="bg10.png" alt="Professional Service">
+                    <div class="slide-content">
+                        <h1>Eco-Friendly Approach</h1>
+                        <p>Using only safe and sustainable products</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="bg11.png" alt="Lawn Treatment">
+                    <div class="slide-content">
+                        <h1>Regular Maintenance</h1>
+                        <p>Keeping your lawn in perfect condition</p>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="bg12.png" alt="Quality Results">
+                    <div class="slide-content">
+                        <h1>Premium Service</h1>
+                        <p>Results that exceed your expectations</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="next-btn" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+                <span class="dot" onclick="currentSlide(5)"></span>
+                <span class="dot" onclick="currentSlide(6)"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section with Parallax -->
+    <section id="services" class="services parallax-section">
+        <div class="parallax-bg"></div>
+        <div class="content">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>Lawn Mowing</h3>
+                    <p>Professional mowing using state-of-the-art equipment</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌱</div>
+                    <h3>Lawn Care</h3>
+                    <p>Comprehensive care including watering, fertilizing, and aeration</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌿</div>
+                    <h3>Weed Control</h3>
+                    <p>Effective weed management using safe and proven methods</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🍂</div>
+                    <h3>Leaf Cleanup</h3>
+                    <p>Seasonal cleanup of leaves and garden debris</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌳</div>
+                    <h3>Landscape Design</h3>
+                    <p>Planning and creating beautiful landscapes</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚜</div>
+                    <h3>Regular Maintenance</h3>
+                    <p>Scheduled maintenance to keep your lawn in perfect condition</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with Parallax -->
+    <section id="about" class="about parallax-section">
+        <div class="parallax-bg"></div>
+        <div class="content">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Pro Lawn Mowing Gurus</h3>
+                    <p>We are a team of professionals specializing in lawn care services throughout Adelaide. With over 10 years of experience, we have helped hundreds of homeowners achieve the perfect lawn they've always wanted.</p>
+                    <p>We use only modern equipment and eco-friendly products. Our team undergoes regular training and stays up-to-date with the latest technologies in lawn care.</p>
+                    <ul class="features-list">
+                        <li>✓ Over 10 years of experience</li>
+                        <li>✓ Professional equipment</li>
+                        <li>✓ Eco-friendly methods</li>
+                        <li>✓ Affordable prices</li>
+                        <li>✓ Quality guarantee</li>
+                        <li>✓ Flexible scheduling</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with Parallax -->
+    <section id="contact" class="contact parallax-section">
+        <div class="parallax-bg"></div>
+        <div class="content">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>0427 075 009<br><span style="font-size: 0.9em; color: #888;">(SMS preferred)</span></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>veryfatwombat@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Address</h3>
+                            <p>Adelaide, SA</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h3>Business Hours</h3>
+                            <p>Mon-Sun: 08:00 AM - 07:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="logotype.png" alt="Pro Lawn Mowing Gurus">
+            </div>
+            <p>&copy; 2025-2026 Pro Lawn Mowing Gurus</p>
+            <p>Professional lawn care in Adelaide</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
